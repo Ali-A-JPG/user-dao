@@ -1,0 +1,14 @@
+services:
+   postgres:
+     image: postgres:17
+     environment:
+       POSTGRES_DB: user_dao
+       POSTGRES_USER: user_dao_app
+       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+     ports:
+       - "127.0.0.1:5433:5432"
+     volumes:
+       - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
