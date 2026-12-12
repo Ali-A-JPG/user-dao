@@ -1,0 +1,16 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-users-table
+      author: user-dao
+      changes:
+        - sqlFile:
+            path: changes/00.00.01/001-create-users-table.sql
+            relativeToChangelogFile: true
+
+  - changeSet:
+      id: 002-create-cards-table
+      author: user-dao
+      changes:
+        - sqlFile:
+            path: changes/00.00.01/002-create-cards-table.sql
+            relativeToChangelogFile: true
